@@ -28,18 +28,18 @@
   <br/><br/>
 
   <!-- Social Media Buttons (Violet & Blue) -->
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/shivam-singh-740a59379?utm_source=share_via&utm_content=profile&utm_medium=member_android">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-4361EE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Button" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/somvanshishivam123-gif">
     <img src="https://img.shields.io/badge/GitHub-Follow-240046?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Button" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="somvanshi.shivam123@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-7209B7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Button" />
   </a>
 
   <br/>
-  <sub>LinkedIn Profile: <code>YOUR_LINKEDIN_URL</code></sub>
+  <sub>LinkedIn Profile: <code>https://www.linkedin.com/in/shivam-singh-740a59379?utm_source=share_via&utm_content=profile&utm_medium=member_android</code></sub>
 
 </div>
 
@@ -134,21 +134,21 @@ I am **Shivam Singh**, a developer focused on **Cybersecurity**, **AI/ML**, and 
 <div align="center">
 
   <!-- Dark Violet & Blue Contribution Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=090814&color=9d4edd&line=4cc9f0&point=e0aaff&area=true&area_color=4361ee&hide_border=true" alt="Dark Violet and Blue GitHub Contribution Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=somvanshishivam123-gif&bg_color=090814&color=9d4edd&line=4cc9f0&point=e0aaff&area=true&area_color=4361ee&hide_border=true" alt="Dark Violet and Blue GitHub Contribution Graph" width="100%" />
 
   <br/><br/>
 
   <!-- GitHub Stats & Top Languages (Dark Violet & Blue Palette) -->
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=090814&title_color=9d4edd&icon_color=4cc9f0&text_color=e2e8f0&ring_color=7209b7&hide_border=true" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=090814&title_color=9d4edd&text_color=e2e8f0&hide_border=true" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=somvanshishivam123-gif&show_icons=true&bg_color=090814&title_color=9d4edd&icon_color=4cc9f0&text_color=e2e8f0&ring_color=7209b7&hide_border=true" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=somvanshishivam123-gif&layout=compact&bg_color=090814&title_color=9d4edd&text_color=e2e8f0&hide_border=true" alt="Top Languages" />
 
   <br/><br/>
 
   <!-- Live Dark Violet & Blue GitHub Badges (Always Available) -->
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=7209b7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=4361ee&label=FOLLOWERS" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge&color=5a189a&label=STARS" alt="Stars" />
-  <img src="https://img.shields.io/github/commit-activity/y/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME?style=for-the-badge&color=3a0ca3&label=COMMIT+ACTIVITY" alt="Commit Activity" />
+  <img src="https://komarev.com/ghpvc/?username=somvanshishivam123-gif&color=7209b7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/somvanshishivam123-gif?style=for-the-badge&color=4361ee&label=FOLLOWERS" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/somvanshishivam123-gif?style=for-the-badge&color=5a189a&label=STARS" alt="Stars" />
+  <img src="https://img.shields.io/github/commit-activity/y/somvanshishivam123-gif/somvanshishivam123-gif?style=for-the-badge&color=3a0ca3&label=COMMIT+ACTIVITY" alt="Commit Activity" />
 
 </div>
 
